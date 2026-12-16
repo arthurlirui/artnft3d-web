@@ -14,3 +14,25 @@
 	width: 10rem;
 	cursor: pointer;
 }
+
+.navRight{
+	display: flex;
+	align-items: center;
+	gap: 1.5rem;
+}
+
+.apiLink{
+	color: #9a9ab0;
+	font-size: 0.95rem;
+	font-weight: 600;
+	text-decoration: none;
+	padding: 0.45rem 0.9rem;
+	border: 1px solid #2f2f44;
+	border-radius: 8px;
+	transition: color 0.15s, border-color 0.15s;
+}
+
+.apiLink:hover{
+	color: #7bd8ff;
+	border-color: #7bd8ff;
+}

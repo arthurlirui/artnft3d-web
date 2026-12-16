@@ -1,0 +1,110 @@
+.page {
+	max-width: 980px;
+	margin: 0 auto;
+	padding: 0 1.5rem 4rem;
+	color: #e8e8f0;
+	font-size: 15px;
+	line-height: 1.7;
+}
+
+.page h1 {
+	font-size: 1.8rem;
+	margin-bottom: 0.4rem;
+}
+
+.page h2 {
+	font-size: 1.2rem;
+	margin: 2.2rem 0 0.8rem;
+	padding-bottom: 0.4rem;
+	border-bottom: 1px solid #2a2a3a;
+}
+
+.page .subtitle {
+	color: #9a9ab0;
+	margin-bottom: 1.6rem;
+}
+
+.page code {
+	background: #1c1c2e;
+	border: 1px solid #2f2f44;
+	border-radius: 4px;
+	padding: 0.1rem 0.4rem;
+	font-size: 0.86em;
+	color: #7bd8ff;
+}
+
+.page pre {
+	background: #12121e;
+	border: 1px solid #2f2f44;
+	border-radius: 8px;
+	padding: 1rem 1.2rem;
+	overflow-x: auto;
+	font-size: 0.84rem;
+	line-height: 1.6;
+}
+
+.page pre code {
+	background: none;
+	border: none;
+	padding: 0;
+	color: #c8d0e0;
+}
+
+.page table {
+	width: 100%;
+	border-collapse: collapse;
+	margin: 0.8rem 0;
+	font-size: 0.9rem;
+}
+
+.page th,
+.page td {
+	text-align: left;
+	padding: 0.5rem 0.7rem;
+	border-bottom: 1px solid #26263a;
+	vertical-align: top;
+}
+
+.page th {
+	color: #9a9ab0;
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.tag {
+	display: inline-block;
+	background: #1c1c2e;
+	border: 1px solid #3a3a55;
+	border-radius: 999px;
+	padding: 0 0.6rem;
+	font-size: 0.78rem;
+	color: #7bd8ff;
+	white-space: nowrap;
+}
+
+.tag.free {
+	color: #55e0a0;
+	border-color: #2a5a44;
+}
+
+.note {
+	background: #1a1a2e;
+	border-left: 3px solid #7b2fff;
+	border-radius: 4px;
+	padding: 0.7rem 1rem;
+	margin: 0.8rem 0;
+	color: #b8b8d0;
+	font-size: 0.88rem;
+}
+
+.badge {
+	display: inline-block;
+	background: linear-gradient(90deg, #7b2fff, #00d4ff);
+	border-radius: 6px;
+	color: #fff;
+	font-size: 0.78rem;
+	font-weight: 700;
+	padding: 0.15rem 0.6rem;
+	margin-left: 0.6rem;
+	vertical-align: middle;
+}

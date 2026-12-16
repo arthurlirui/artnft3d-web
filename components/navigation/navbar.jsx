@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ConnectButton } from "@rainbow-me/rainbowkit";
 import styles from "../../styles/Navbar.module.css";
 export default function Navbar() {
@@ -9,7 +10,12 @@ export default function Navbar() {
 					src="/ArtNFT3D.svg"
 				></img>
 			</a>
-			<ConnectButton></ConnectButton>
+			<div className={styles.navRight}>
+				<Link href="/agent-docs" className={styles.apiLink}>
+					智能体 API
+				</Link>
+				<ConnectButton></ConnectButton>
+			</div>
 		</nav>
 	);
 }

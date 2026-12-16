@@ -71,6 +71,11 @@ typings/
 # dotenv environment variables file
 .env
 .env.test
+.env.local
+.env*.local
+
+# Agent API 运行时数据（API Key 哈希与积分流水）
+data/
 
 # parcel-bundler cache (https://parceljs.org/)
 .cache
