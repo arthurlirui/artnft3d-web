@@ -69,6 +69,7 @@ export function getChain() {
 export const NAV_LINKS = [
   { href: "/", label: "Home" },
   { href: "/explore", label: "Explore" },
+  { href: "/explore-chain", label: "Explore Chain" },
   { href: "/gallery", label: "3D Gallery" },
   { href: "/create", label: "Create" },
 ] as const;
